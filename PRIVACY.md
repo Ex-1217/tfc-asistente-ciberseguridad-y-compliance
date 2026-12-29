@@ -1,9 +1,9 @@
-# Política de privacidad — n8n-TFC
+# Política de privacidad — n8n Carlos
 
-**Última actualización:** 04/10/2026
+**Última actualización:** 29/12/2026
 
 ## Qué es
-n8n-TFC es una aplicación de **uso personal** que conecta mi instancia privada de n8n con mi propia cuenta de Google (Gmail y Google Drive). No es un servicio público ni tiene otros usuarios.
+n8n Carlos es una aplicación de **uso personal** que conecta mi instancia privada de n8n con mi propia cuenta de Google (Gmail y Google Drive). No es un servicio público ni tiene otros usuarios.
 
 ## Qué datos usa
 - **Gmail:** lee los correos de la bandeja de entrada, les pone etiquetas y crea borradores de respuesta. **No envía ni borra correos.**
